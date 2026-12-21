@@ -224,6 +224,7 @@ Model Context Protocol servers, bridges, and integrations.
 | [grab/cursor-talk-to-figma-mcp](https://github.com/grab/cursor-talk-to-figma-mcp) | 6.6k ⭐ | TalkToFigma: MCP integration between AI Agent (Cursor, |
 | [olimorris/codecompanion.nvim](https://github.com/olimorris/codecompanion.nvim) | 6.4k ⭐ | ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea ... |
 | [glitternetwork/pinme](https://github.com/glitternetwork/pinme) | 3.2k ⭐ | Deploy Your Frontend in a Single Command. |
+| [traxy-ai/traxy-plugin](https://github.com/traxy-ai/traxy-plugin) | - | AI GTM engine for B2B teams: remote OAuth MCP server (https://api.traxy.ai/api/v1/mcp) and agent skills for B2B lead discovery, ICP prospecting, and LinkedIn and email outbound. |
 
 ## 🔀 Routing & Proxy
 
