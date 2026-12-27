@@ -143,6 +143,7 @@ Tools for coordinating multiple AI agents and complex workflows.
 | [TradersPost/pinescript-agents](https://github.com/TradersPost/pinescript-agents) | 71 ⭐ | toolset for developing TradingView pine |
 | [askjohngeorge/askjg-claude-agents](https://github.com/askjohngeorge/askjg-claude-agents) | 51 ⭐ | Production-ready Claude AI agents and skill templates by askjohngeorge |
 | [fengyunzaidushi/claude-code-subagents](https://github.com/fengyunzaidushi/claude-code-subagents) | 11 ⭐ | A curated collection of production-ready |
+| [pnetcloud/plex-ai](https://github.com/pnetcloud/plex-ai) | 187 ⭐ | Configures specialist Claude Code agents with model profiles and validated handoffs. |
 
 ## 🔌 Skills & Plugins
 

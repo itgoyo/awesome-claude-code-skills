@@ -143,6 +143,7 @@ Claude Code 官方仓库与 Anthropic 维护的核心资源。
 | [TradersPost/pinescript-agents](https://github.com/TradersPost/pinescript-agents) | 71 ⭐ | toolset for developing TradingView pine |
 | [askjohngeorge/askjg-claude-agents](https://github.com/askjohngeorge/askjg-claude-agents) | 51 ⭐ | Production-ready Claude AI agents and skill templates by askjohngeorge |
 | [fengyunzaidushi/claude-code-subagents](https://github.com/fengyunzaidushi/claude-code-subagents) | 11 ⭐ | A curated collection of production-ready |
+| [pnetcloud/plex-ai](https://github.com/pnetcloud/plex-ai) | 187 ⭐ | 为 Claude Code 专业代理配置各角色的模型档位，并校验任务交接。 |
 
 ## 🔌 技能与插件
 
